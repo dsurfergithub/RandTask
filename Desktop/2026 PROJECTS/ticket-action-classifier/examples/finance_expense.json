@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-01-04T17:13:55+01:00",
+  "input": {
+    "length": 38
+  },
+  "result": {
+    "category": "FINANCE",
+    "priority": "MEDIUM",
+    "action": "Validate request and request missing documentation",
+    "owner_role": "Finance Analyst",
+    "confidence": 40,
+    "evidence": [
+      "Keyword-based heuristic (Day 1)"
+    ]
+  },
+  "notes": [
+    "Day 1 uses simple heuristics. AI-based classification will be added later."
+  ]
+}

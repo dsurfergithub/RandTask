@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-01-04T17:13:55+01:00",
+  "input": {
+    "length": 31
+  },
+  "result": {
+    "category": "IT_SUPPORT",
+    "priority": "MEDIUM",
+    "action": "Diagnose issue and request required details",
+    "owner_role": "IT Administrator",
+    "confidence": 40,
+    "evidence": [
+      "Keyword-based heuristic (Day 1)"
+    ]
+  },
+  "notes": [
+    "Day 1 uses simple heuristics. AI-based classification will be added later."
+  ]
+}
