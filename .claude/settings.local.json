@@ -2,7 +2,8 @@
   "permissions": {
     "allow": [
       "Read(//c/Users/Duser/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/3a14cabc-679a-4e03-ad61-169d06818ce3/2a8ee24e-34fc-4d8d-ba45-e7838d5fe327/skills/skill-creator/**)",
-      "Bash(PYTHONUTF8=1 python -m scripts.package_skill ../notebooklm)"
+      "Bash(PYTHONUTF8=1 python -m scripts.package_skill ../notebooklm)",
+      "Bash(pip install:*)"
     ]
   }
 }
